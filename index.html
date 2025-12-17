@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форми з JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Приклади форм</h1>
+
+    <!-- Форма текстових даних -->
+    <form id="textForm">
+        <label for="name">Ім'я:</label>
+        <input type="text" id="name" name="name" required>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        
+        <button type="submit">Надіслати</button>
+    </form>
+
+    <!-- Форма з вибором -->
+    <form id="selectForm">
+        <label for="color">Виберіть колір:</label>
+        <select id="color" name="color">
+            <option value="red">Червоний</option>
+            <option value="green">Зелений</option>
+            <option value="blue">Синій</option>
+        </select>
+        <button type="submit">Підтвердити</button>
+    </form>
+
+    <!-- Форма з радіо-кнопками -->
+    <form id="radioForm">
+        <p>Обери свій улюблений фрукт:</p>
+        <label><input type="radio" name="fruit" value="apple"> Яблуко</label>
+        <label><input type="radio" name="fruit" value="banana"> Банан</label>
+        <label><input type="radio" name="fruit" value="orange"> Апельсин</label>
+        <button type="submit">Надіслати</button>
+    </form>
+
+    <!-- Місце для виводу результатів -->
+    <div id="output"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
